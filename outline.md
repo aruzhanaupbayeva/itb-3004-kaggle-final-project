@@ -1,6 +1,6 @@
 # Defence outline — Traffic sign classification (GTSRB), level A
 
-About 7 minutes. Figures are in `../figures/`, all numbers are in `../PROJECT.md`.
+About 7 minutes. Figures are the `.png` files in the repository root; all numbers are in `PROJECT.md`.
 
 ## 1. Task (30 s)
 - 43 types of German traffic signs, Kaggle GTSRB. Input: a 32×32 photo of a sign. Output: the class.
