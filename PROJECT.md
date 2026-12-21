@@ -5,7 +5,7 @@
 - Project title: Traffic sign classification with a simple CNN and a CNN ensemble (GTSRB)
 - Target level (A, B, or D): **A**
 - Kaggle competition or dataset URL: https://www.kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign
-- Repository URL: https://github.com/YOUR_LOGIN/itb-3004-kaggle-final-project <!-- TODO: replace YOUR_LOGIN -->
+- Repository URL: https://github.com/aruzhanaupbayeva/itb-3004-kaggle-final-project
 
 Follow the submission steps in [README.md](README.md).
 
@@ -132,7 +132,7 @@ The test scores are higher than the validation means because the final models tr
 images instead of ≈25,000. Only the selected model matters for the final result; the others are shown for
 comparison.
 
-**Errors by group** (cell 14, `figures/group_errors.png`):
+**Errors by group** (cell 14, `group_errors.png`):
 
 | Group (test set) | Images | Tracks | Error, single CNN | Error, selected ensemble |
 | --- | --- | --- | --- | --- |
@@ -148,7 +148,7 @@ comparison.
   what the contrast versions are meant to do.
 - After that, dark images are no longer the problem: the remaining errors are mostly on normal-brightness images.
 
-**Failure case** (`figures/failure_examples.png`, cell 14). Errors come in **whole tracks**.
+**Failure case** (`failure_examples.png`, cell 14). Errors come in **whole tracks**.
 - The most frequent confusions are class 32 → 41 (30 errors: "end of all limits" vs "end of no passing", both grey
   discs with a diagonal stripe), class 30 → 11 (23 errors: two red-bordered triangles), 80 → 60 km/h (17) and 20 → 30 km/h (10).
 - The failure examples show one blurry, washed-out 20 km/h sign whose frames are almost all read as 30 km/h. At
@@ -188,7 +188,7 @@ No Kaggle leaderboard applies: this is a dataset, not a competition.
 
 ## Defence materials
 
-Defence outline: [`defence/outline.md`](defence/outline.md).
+Defence outline: [`outline.md`](outline.md).
 
 ## Related machine learning paper (A level)
 
@@ -217,7 +217,7 @@ simply from averaging several networks.
   matters, not only the number of models.
 
 **Comparison with and without the idea** (same folds, same CNN, same training; only the input images change;
-`figures/paper_comparison.png`):
+`paper_comparison.png`):
 
 | Training data | 1 CNN | 3 CNNs, different seeds | 3 CNNs, different contrast | Contrast ensemble vs 1 CNN | Contrast ensemble vs seed ensemble |
 | --- | --- | --- | --- | --- | --- |
